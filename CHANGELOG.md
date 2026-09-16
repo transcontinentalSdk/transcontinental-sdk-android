@@ -2,6 +2,18 @@
 
 ## [3.x] - Unreleased
 
+## [3.5.0] - 2026-09-15
+
+### Added
+
+- Support for API-driven, dynamic page inserts
+
+### Fixed
+
+- Animations now correctly adhere to their loop delay
+- Clickable animations render reliably
+- Clickable animations now expose addition product information
+
 ## [3.4.0] - 2026-07-04
 
 ### Changed

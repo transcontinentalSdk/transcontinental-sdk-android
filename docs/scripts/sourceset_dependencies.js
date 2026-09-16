@@ -1,1 +1,1 @@
-sourceset_dependencies='{":digitalflyer/debug":[],":digitalflyer/main":[],":digitalflyer/release":[]}'
+sourceset_dependencies='{":digitalflyer/main":[],":digitalflyer/release":[]}'
