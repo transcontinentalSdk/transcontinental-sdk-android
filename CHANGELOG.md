@@ -2,6 +2,16 @@
 
 ## [3.x] - Unreleased
 
+## [3.6.0] - 2026-12-02
+
+### Added
+
+- Added 'scrollTarget' configuration to allowing scrolling to a page on Flyer load
+
+### Fixed
+
+- Fixed some click regions with inverted event bubbling
+
 ## [3.5.0] - 2026-09-15
 
 ### Added
